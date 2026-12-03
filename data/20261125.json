@@ -1,0 +1,115 @@
+{
+  "date": "20261125",
+  "activity": [
+    {
+      "time": "8:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:15",
+      "label": "Hobby"
+    },
+    {
+      "time": "8:30",
+      "label": "Life"
+    },
+    {
+      "time": "9:30",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "11:00",
+      "label": "Work"
+    },
+    {
+      "time": "13:00",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "努力は成果になりますか"
+      ]
+    },
+    {
+      "time": "13:45",
+      "label": "Life",
+      "events": [
+        "準備"
+      ]
+    },
+    {
+      "time": "14:30",
+      "label": "Work"
+    },
+    {
+      "time": "15:00",
+      "label": "Work",
+      "events": [
+        "画角調整無駄な楽しい時間"
+      ]
+    },
+    {
+      "time": "16:00",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "めっちゃ適当に長々喋れるやん"
+      ]
+    },
+    {
+      "time": "16:45",
+      "label": "Work"
+    },
+    {
+      "time": "17:30",
+      "label": "Work"
+    },
+    {
+      "time": "18:00",
+      "label": "Work",
+      "rating": -1,
+      "events": [
+        "蛇足"
+      ]
+    },
+    {
+      "time": "18:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "20:00",
+      "label": "Life",
+      "events": [
+        "ソーセージと明太子"
+      ]
+    },
+    {
+      "time": "21:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "22:00",
+      "label": "Care",
+      "events": [
+        "目指せスウェーデン"
+      ]
+    },
+    {
+      "time": "23:00",
+      "label": "Hobby",
+      "rating": -1,
+      "events": [
+        "今日の蛇足",
+        "さっさと寝ろ"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "rating": -1,
+      "events": [
+        "Failed"
+      ]
+    }
+  ]
+}

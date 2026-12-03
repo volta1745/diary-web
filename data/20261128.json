@@ -1,0 +1,89 @@
+{
+  "date": "20261128",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "2:15",
+      "label": "Hobby",
+      "rating": 1
+    },
+    {
+      "time": "10:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "11:15",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "12:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "13:00",
+      "label": "Life"
+    },
+    {
+      "time": "13:45",
+      "label": "Care",
+      "rating": 1,
+      "events": [
+        "私だけ馴染めない、でもこれは無知の知"
+      ]
+    },
+    {
+      "time": "14:15",
+      "label": "Go-out"
+    },
+    {
+      "time": "14:45",
+      "label": "Life"
+    },
+    {
+      "time": "15:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "19:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "19:45",
+      "label": "Life"
+    },
+    {
+      "time": "20:30",
+      "label": "Go-out",
+      "events": [
+        "散歩その2"
+      ]
+    },
+    {
+      "time": "21:00",
+      "label": "Life"
+    },
+    {
+      "time": "21:45",
+      "label": "None"
+    },
+    {
+      "time": "24:00",
+      "label": "Hobby",
+      "events": [
+        "ドラマ"
+      ]
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 0,
+    "R": 3,
+    "M": 2,
+    "A": 0
+  }
+}

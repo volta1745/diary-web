@@ -1,0 +1,75 @@
+{
+  "date": "20261203",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "8:45",
+      "label": "Sleep"
+    },
+    {
+      "time": "9:00",
+      "label": "Life"
+    },
+    {
+      "time": "11:00",
+      "label": "Work"
+    },
+    {
+      "time": "11:30",
+      "label": "None"
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "14:30",
+      "label": "Work"
+    },
+    {
+      "time": "15:30",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "16:00",
+      "label": "Work"
+    },
+    {
+      "time": "17:00",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "良い立ち回り"
+      ]
+    },
+    {
+      "time": "18:00",
+      "label": "Work"
+    },
+    {
+      "time": "19:00",
+      "label": "Life"
+    },
+    {
+      "time": "22:30",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "23:30",
+      "label": "Life"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 1,
+    "R": 2,
+    "M": 2,
+    "A": 1
+  }
+}

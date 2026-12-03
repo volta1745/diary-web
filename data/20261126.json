@@ -1,0 +1,92 @@
+{
+  "date": "20261126",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "1:00",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "8:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:30",
+      "label": "Life"
+    },
+    {
+      "time": "9:45",
+      "label": "Work",
+      "rating": -1
+    },
+    {
+      "time": "10:15",
+      "label": "None"
+    },
+    {
+      "time": "11:00",
+      "label": "Work"
+    },
+    {
+      "time": "11:30",
+      "label": "None"
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "14:00",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "努力は無駄か？"
+      ]
+    },
+    {
+      "time": "14:45",
+      "label": "Work",
+      "events": [
+        "恥ずかしいけど頑張ったので◎",
+        "びっくりするほど上手く喋れん"
+      ]
+    },
+    {
+      "time": "17:30",
+      "label": "Work"
+    },
+    {
+      "time": "19:30",
+      "label": "Work"
+    },
+    {
+      "time": "20:30",
+      "label": "Life"
+    },
+    {
+      "time": "21:45",
+      "label": "Sleep",
+      "rating": -1,
+      "events": [
+        "Failed"
+      ]
+    },
+    {
+      "time": "22:45",
+      "label": "Life"
+    },
+    {
+      "time": "23:30",
+      "label": "Hobby",
+      "rating": 2,
+      "events": [
+        "🎫"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Life"
+    }
+  ]
+}
