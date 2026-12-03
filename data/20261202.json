@@ -1,0 +1,93 @@
+{
+  "date": "20261202",
+  "activity": [
+    {
+      "time": "2:15",
+      "label": "Sleep",
+      "rating": 1
+    },
+    {
+      "time": "3:15",
+      "label": "Hobby"
+    },
+    {
+      "time": "3:45",
+      "label": "Music"
+    },
+    {
+      "time": "4:30",
+      "label": "Care"
+    },
+    {
+      "time": "4:45",
+      "label": "Care",
+      "events": [
+        "None->Care"
+      ]
+    },
+    {
+      "time": "5:30",
+      "label": "Life"
+    },
+    {
+      "time": "6:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "6:45",
+      "label": "Life"
+    },
+    {
+      "time": "8:30",
+      "label": "Transit"
+    },
+    {
+      "time": "12:00",
+      "label": "Work"
+    },
+    {
+      "time": "13:00",
+      "label": "Life",
+      "rating": 1
+    },
+    {
+      "time": "14:15",
+      "label": "Work",
+      "events": [
+        "可もなく不可もないコメントをした"
+      ]
+    },
+    {
+      "time": "17:30",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "18:30",
+      "label": "Work",
+      "rating": -1,
+      "events": [
+        "こわいよー"
+      ]
+    },
+    {
+      "time": "20:15",
+      "label": "Transit"
+    },
+    {
+      "time": "22:00",
+      "label": "Life",
+      "rating": -1,
+      "events": [
+        "頭痛が酷い"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "events": [
+        "寝ても寝ても眠い"
+      ]
+    }
+  ]
+}

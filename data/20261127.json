@@ -1,0 +1,73 @@
+{
+  "date": "20261127",
+  "activity": [
+    {
+      "time": "5:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "6:45",
+      "label": "Life"
+    },
+    {
+      "time": "8:30",
+      "label": "Transit"
+    },
+    {
+      "time": "12:00",
+      "label": "Work",
+      "rating": -1
+    },
+    {
+      "time": "13:00",
+      "label": "Life",
+      "rating": -1,
+      "events": [
+        "喋り下手すぎて流石にdamaged"
+      ]
+    },
+    {
+      "time": "17:45",
+      "label": "Work"
+    },
+    {
+      "time": "19:00",
+      "label": "Transit"
+    },
+    {
+      "time": "19:45",
+      "label": "Go-out",
+      "events": [
+        "散歩"
+      ]
+    },
+    {
+      "time": "21:00",
+      "label": "Life"
+    },
+    {
+      "time": "22:00",
+      "label": "Hobby",
+      "events": [
+        "VIVANTお金稼ぎになっちゃった",
+        "番宣が主流になっちゃったじてんでね。",
+        "それでもちゃんと面白かった"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Hobby",
+      "rating": 1,
+      "events": [
+        "楽しい🍴"
+      ]
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 1,
+    "R": 3,
+    "M": 2,
+    "A": 3
+  }
+}

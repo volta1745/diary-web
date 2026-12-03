@@ -1,0 +1,104 @@
+{
+  "date": "20261129",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "1:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "1:30",
+      "label": "None"
+    },
+    {
+      "time": "2:00",
+      "label": "Life"
+    },
+    {
+      "time": "11:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "12:30",
+      "label": "Hobby",
+      "rating": -2,
+      "events": [
+        "人生の無駄、何も覚えてない"
+      ]
+    },
+    {
+      "time": "13:30",
+      "label": "Life"
+    },
+    {
+      "time": "14:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "14:45",
+      "label": "Hobby",
+      "rating": -2
+    },
+    {
+      "time": "15:30",
+      "label": "Life",
+      "events": [
+        "食洗機と人生の時間について"
+      ]
+    },
+    {
+      "time": "15:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "17:00",
+      "label": "Life",
+      "events": [
+        "お金管理とか"
+      ]
+    },
+    {
+      "time": "17:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "19:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "19:30",
+      "label": "Life"
+    },
+    {
+      "time": "20:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "20:45",
+      "label": "Life"
+    },
+    {
+      "time": "21:30",
+      "label": "English",
+      "events": [
+        "Just talking to people for a while fills may heart"
+      ]
+    },
+    {
+      "time": "21:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "rating": -2
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 1,
+    "R": 3,
+    "M": 3,
+    "A": 2
+  }
+}

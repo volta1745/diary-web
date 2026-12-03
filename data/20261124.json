@@ -1,0 +1,79 @@
+{
+  "date": "20261124",
+  "activity": [
+    {
+      "time": "7:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:00",
+      "label": "Life"
+    },
+    {
+      "time": "9:30",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "頑張った方"
+      ]
+    },
+    {
+      "time": "11:00",
+      "label": "Work"
+    },
+    {
+      "time": "12:00",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "いうべきこと言えていた"
+      ]
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "19:15",
+      "label": "Work",
+      "events": [
+        "総じて普通"
+      ]
+    },
+    {
+      "time": "20:45",
+      "label": "Life"
+    },
+    {
+      "time": "21:15",
+      "label": "Life",
+      "events": [
+        "オムライス"
+      ]
+    },
+    {
+      "time": "21:45",
+      "label": "Hobby",
+      "rating": 1,
+      "events": [
+        "下なのに暖かい気持ちになる"
+      ]
+    },
+    {
+      "time": "22:15",
+      "label": "Life",
+      "rating": 1
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 1,
+    "M": 2,
+    "A": 2
+  }
+}
