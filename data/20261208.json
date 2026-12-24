@@ -1,0 +1,95 @@
+{
+  "date": "20261208",
+  "activity": [
+    {
+      "time": "1:00",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "8:45",
+      "label": "Sleep"
+    },
+    {
+      "time": "9:00",
+      "label": "Life"
+    },
+    {
+      "time": "10:30",
+      "label": "Work"
+    },
+    {
+      "time": "11:00",
+      "label": "None"
+    },
+    {
+      "time": "12:00",
+      "label": "Transit"
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "14:00",
+      "label": "Work"
+    },
+    {
+      "time": "14:45",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "問題なく完了怖かったー",
+        "色眼鏡で人を恐れてる"
+      ]
+    },
+    {
+      "time": "16:30",
+      "label": "Work"
+    },
+    {
+      "time": "17:30",
+      "label": "Life"
+    },
+    {
+      "time": "18:00",
+      "label": "Work"
+    },
+    {
+      "time": "21:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "21:45",
+      "label": "Hobby",
+      "rating": -1,
+      "events": [
+        "ぐだ"
+      ]
+    },
+    {
+      "time": "22:15",
+      "label": "Hobby"
+    },
+    {
+      "time": "23:00",
+      "label": "Life"
+    },
+    {
+      "time": "23:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "rating": -1
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 1,
+    "M": 2,
+    "A": 2
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "date": "20261214",
+  "activity": [
+    {
+      "time": "8:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:45",
+      "label": "Life"
+    },
+    {
+      "time": "12:00",
+      "label": "Work"
+    },
+    {
+      "time": "13:00",
+      "label": "Life"
+    },
+    {
+      "time": "18:00",
+      "label": "Work"
+    },
+    {
+      "time": "19:30",
+      "label": "Life"
+    },
+    {
+      "time": "20:45",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "21:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Hobby",
+      "rating": -1
+    }
+  ],
+  "perma": {
+    "P": 1,
+    "E": 1,
+    "R": 1,
+    "M": 2,
+    "A": 1
+  }
+}

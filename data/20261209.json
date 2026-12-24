@@ -1,0 +1,75 @@
+{
+  "date": "20261209",
+  "activity": [
+    {
+      "time": "3:00",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "5:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "6:45",
+      "label": "Life"
+    },
+    {
+      "time": "8:30",
+      "label": "Transit"
+    },
+    {
+      "time": "12:30",
+      "label": "Work"
+    },
+    {
+      "time": "13:30",
+      "label": "Life",
+      "rating": 1
+    },
+    {
+      "time": "15:30",
+      "label": "Work"
+    },
+    {
+      "time": "16:00",
+      "label": "Work",
+      "rating": -1,
+      "events": [
+        "1on1 安定に従事＝まだダメ宣告？"
+      ]
+    },
+    {
+      "time": "16:30",
+      "label": "Work"
+    },
+    {
+      "time": "17:00",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "18:15",
+      "label": "Work"
+    },
+    {
+      "time": "20:00",
+      "label": "Transit"
+    },
+    {
+      "time": "21:30",
+      "label": "Life"
+    },
+    {
+      "time": "22:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "events": [
+        "ねてもねてもねむい"
+      ]
+    }
+  ]
+}
