@@ -1,0 +1,87 @@
+{
+  "date": "20261205",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "0:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "1:30",
+      "label": "Care"
+    },
+    {
+      "time": "2:30",
+      "label": "Life"
+    },
+    {
+      "time": "3:30",
+      "label": "Hobby",
+      "rating": 1,
+      "events": [
+        "ソファにて"
+      ]
+    },
+    {
+      "time": "10:15",
+      "label": "Sleep"
+    },
+    {
+      "time": "10:30",
+      "label": "Hobby",
+      "rating": -1,
+      "events": [
+        "ぐだ"
+      ]
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "13:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "14:00",
+      "label": "Code"
+    },
+    {
+      "time": "17:00",
+      "label": "Code",
+      "rating": 2,
+      "events": [
+        "集中って素晴らしい、頭痛くなるけど"
+      ]
+    },
+    {
+      "time": "18:30",
+      "label": "Life"
+    },
+    {
+      "time": "20:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "20:30",
+      "label": "Life"
+    },
+    {
+      "time": "21:00",
+      "label": "None",
+      "rating": -1
+    },
+    {
+      "time": "21:15",
+      "label": "Life"
+    },
+    {
+      "time": "23:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "date": "20261207",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "0:30",
+      "label": "Go-out",
+      "rating": 1,
+      "events": [
+        "散歩は楽しい"
+      ]
+    },
+    {
+      "time": "0:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "2:30",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "3:00",
+      "label": "None"
+    },
+    {
+      "time": "8:45",
+      "label": "Sleep"
+    },
+    {
+      "time": "9:00",
+      "label": "Life"
+    },
+    {
+      "time": "11:00",
+      "label": "Work"
+    },
+    {
+      "time": "11:30",
+      "label": "Work"
+    },
+    {
+      "time": "12:00",
+      "label": "None"
+    },
+    {
+      "time": "12:45",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "13:15",
+      "label": "Life"
+    },
+    {
+      "time": "14:00",
+      "label": "Work"
+    },
+    {
+      "time": "14:30",
+      "label": "Work"
+    },
+    {
+      "time": "15:30",
+      "label": "Work"
+    },
+    {
+      "time": "16:30",
+      "label": "Work",
+      "rating": -1
+    },
+    {
+      "time": "18:15",
+      "label": "Work"
+    },
+    {
+      "time": "19:00",
+      "label": "Life"
+    },
+    {
+      "time": "19:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "20:30",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "21:30",
+      "label": "Life"
+    },
+    {
+      "time": "22:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "rating": -1
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 2,
+    "M": 2,
+    "A": 2
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "date": "20261204",
+  "activity": [
+    {
+      "time": "8:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:45",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "9:00",
+      "label": "Life"
+    },
+    {
+      "time": "10:30",
+      "label": "Work"
+    },
+    {
+      "time": "11:00",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "PP検証良さげ"
+      ]
+    },
+    {
+      "time": "11:30",
+      "label": "Work"
+    },
+    {
+      "time": "12:00",
+      "label": "Life"
+    },
+    {
+      "time": "12:45",
+      "label": "None"
+    },
+    {
+      "time": "13:30",
+      "label": "Work"
+    },
+    {
+      "time": "14:00",
+      "label": "Life"
+    },
+    {
+      "time": "14:30",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "一人の方が良い"
+      ]
+    },
+    {
+      "time": "15:00",
+      "label": "Work"
+    },
+    {
+      "time": "16:30",
+      "label": "Hobby",
+      "rating": -2
+    },
+    {
+      "time": "17:30",
+      "label": "Work"
+    },
+    {
+      "time": "20:30",
+      "label": "Sleep",
+      "rating": 1,
+      "events": [
+        "よく寝れた"
+      ]
+    },
+    {
+      "time": "21:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "23:30",
+      "label": "Life"
+    },
+    {
+      "time": "24:00",
+      "label": "Hobby"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 0,
+    "R": 3,
+    "M": 2,
+    "A": 0
+  }
+}

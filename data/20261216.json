@@ -1,0 +1,57 @@
+{
+  "date": "20261216",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "8:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:30",
+      "label": "Life"
+    },
+    {
+      "time": "10:00",
+      "label": "Hobby",
+      "rating": -1,
+      "events": [
+        "ぐだぐだ"
+      ]
+    },
+    {
+      "time": "11:15",
+      "label": "Hobby"
+    },
+    {
+      "time": "12:00",
+      "label": "Life"
+    },
+    {
+      "time": "13:00",
+      "label": "None"
+    },
+    {
+      "time": "13:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "17:15",
+      "label": "Sleep"
+    },
+    {
+      "time": "20:00",
+      "label": "Life"
+    },
+    {
+      "time": "24:00",
+      "label": "Code"
+    }
+  ],
+  "perma": {
+    "P": 1,
+    "E": 1,
+    "R": 0,
+    "M": 2,
+    "A": 2
+  }
+}

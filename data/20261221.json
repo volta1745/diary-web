@@ -1,0 +1,92 @@
+{
+  "date": "20261221",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "3:00",
+      "label": "Code"
+    },
+    {
+      "time": "3:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "8:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "9:00",
+      "label": "Work"
+    },
+    {
+      "time": "9:30",
+      "label": "Life"
+    },
+    {
+      "time": "11:45",
+      "label": "Work"
+    },
+    {
+      "time": "12:45",
+      "label": "Life"
+    },
+    {
+      "time": "14:00",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "14:30",
+      "label": "Work"
+    },
+    {
+      "time": "15:15",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "16:00",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "開発簡単"
+      ]
+    },
+    {
+      "time": "17:30",
+      "label": "Work"
+    },
+    {
+      "time": "19:00",
+      "label": "Life"
+    },
+    {
+      "time": "20:15",
+      "label": "Life"
+    },
+    {
+      "time": "20:45",
+      "label": "None"
+    },
+    {
+      "time": "21:15",
+      "label": "Life"
+    },
+    {
+      "time": "22:00",
+      "label": "None"
+    },
+    {
+      "time": "23:45",
+      "label": "Sleep",
+      "rating": -1
+    }
+  ],
+  "perma": {
+    "P": 1,
+    "E": 2,
+    "R": 2,
+    "M": 2,
+    "A": 2
+  }
+}

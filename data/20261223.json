@@ -1,0 +1,72 @@
+{
+  "date": "20261223",
+  "activity": [
+    {
+      "time": "0:30",
+      "label": "Life"
+    },
+    {
+      "time": "0:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "8:45",
+      "label": "Sleep"
+    },
+    {
+      "time": "9:00",
+      "label": "Life"
+    },
+    {
+      "time": "12:00",
+      "label": "Work"
+    },
+    {
+      "time": "13:00",
+      "label": "Work",
+      "events": [
+        "プラマイゼロな評価"
+      ]
+    },
+    {
+      "time": "14:00",
+      "label": "Work"
+    },
+    {
+      "time": "15:15",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "16:30",
+      "label": "Work"
+    },
+    {
+      "time": "17:45",
+      "label": "Work"
+    },
+    {
+      "time": "19:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "21:00",
+      "label": "Sleep",
+      "rating": -1,
+      "events": [
+        "Failed"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Hobby"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 0,
+    "M": 2,
+    "A": 2
+  }
+}

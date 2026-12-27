@@ -1,0 +1,81 @@
+{
+  "date": "20261215",
+  "activity": [
+    {
+      "time": "0:30",
+      "label": "Care",
+      "rating": 1
+    },
+    {
+      "time": "1:00",
+      "label": "Life"
+    },
+    {
+      "time": "2:00",
+      "label": "Hobby",
+      "rating": 1
+    },
+    {
+      "time": "9:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "12:00",
+      "label": "Work"
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "13:30",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "15:00",
+      "label": "Work"
+    },
+    {
+      "time": "15:30",
+      "label": "Work",
+      "rating": -1
+    },
+    {
+      "time": "17:00",
+      "label": "Life"
+    },
+    {
+      "time": "17:45",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "19:00",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "21:45",
+      "label": "Life"
+    },
+    {
+      "time": "23:00",
+      "label": "Hobby",
+      "events": [
+        "過去の日記"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 2,
+    "M": 2,
+    "A": 2
+  }
+}

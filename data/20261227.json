@@ -1,0 +1,83 @@
+{
+  "date": "20261227",
+  "activity": [
+    {
+      "time": "11:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "11:45",
+      "label": "Life"
+    },
+    {
+      "time": "12:15",
+      "label": "Hobby",
+      "events": [
+        "ドラマ"
+      ]
+    },
+    {
+      "time": "13:00",
+      "label": "Code"
+    },
+    {
+      "time": "14:00",
+      "label": "None"
+    },
+    {
+      "time": "15:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "16:30",
+      "label": "Code"
+    },
+    {
+      "time": "17:00",
+      "label": "None"
+    },
+    {
+      "time": "18:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "19:30",
+      "label": "Life"
+    },
+    {
+      "time": "20:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "20:45",
+      "label": "Life"
+    },
+    {
+      "time": "21:15",
+      "label": "Music"
+    },
+    {
+      "time": "22:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "23:15",
+      "label": "Code",
+      "rating": 2,
+      "events": [
+        "しずかなインターネットを発見"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 2,
+    "M": 3,
+    "A": 2
+  }
+}

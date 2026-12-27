@@ -1,0 +1,30 @@
+{
+  "date": "20261213",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "1:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "11:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "14:30",
+      "label": "Music"
+    },
+    {
+      "time": "21:30",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ]
+}

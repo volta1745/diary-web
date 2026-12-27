@@ -1,0 +1,49 @@
+{
+  "date": "20261218",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "5:45",
+      "label": "Sleep"
+    },
+    {
+      "time": "6:45",
+      "label": "Transit"
+    },
+    {
+      "time": "11:45",
+      "label": "Work"
+    },
+    {
+      "time": "12:45",
+      "label": "Life"
+    },
+    {
+      "time": "18:30",
+      "label": "Work"
+    },
+    {
+      "time": "19:30",
+      "label": "Transit"
+    },
+    {
+      "time": "23:00",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "ミスなく理性弱く話せて偉い"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Transit"
+    }
+  ],
+  "perma": {
+    "P": 3,
+    "E": 3,
+    "R": 3,
+    "M": 3,
+    "A": 3
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "date": "20261206",
+  "activity": [
+    {
+      "time": "11:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "11:30",
+      "label": "Life"
+    },
+    {
+      "time": "13:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "15:00",
+      "label": "Life"
+    },
+    {
+      "time": "18:00",
+      "label": "Sleep",
+      "events": [
+        "死の頭痛"
+      ]
+    },
+    {
+      "time": "18:30",
+      "label": "Life"
+    },
+    {
+      "time": "20:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "21:00",
+      "label": "Life",
+      "rating": 1,
+      "events": [
+        "おしゃれに模様替え"
+      ]
+    },
+    {
+      "time": "23:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "24:00",
+      "label": "Life"
+    }
+  ],
+  "perma": {
+    "P": 1,
+    "E": 2,
+    "R": 0,
+    "M": 2,
+    "A": 2
+  }
+}

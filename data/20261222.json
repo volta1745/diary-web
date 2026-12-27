@@ -1,0 +1,105 @@
+{
+  "date": "20261222",
+  "activity": [
+    {
+      "time": "1:00",
+      "label": "Life",
+      "events": [
+        "寝れないので掃除"
+      ]
+    },
+    {
+      "time": "2:00",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "7:30",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:00",
+      "label": "None"
+    },
+    {
+      "time": "8:30",
+      "label": "Life"
+    },
+    {
+      "time": "11:00",
+      "label": "Work"
+    },
+    {
+      "time": "11:30",
+      "label": "Life"
+    },
+    {
+      "time": "12:45",
+      "label": "Transit"
+    },
+    {
+      "time": "13:30",
+      "label": "Work"
+    },
+    {
+      "time": "14:00",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "上手い立ち回りと提案"
+      ]
+    },
+    {
+      "time": "15:45",
+      "label": "Work"
+    },
+    {
+      "time": "18:15",
+      "label": "Work"
+    },
+    {
+      "time": "18:45",
+      "label": "Transit",
+      "rating": 1,
+      "events": [
+        "綺麗"
+      ]
+    },
+    {
+      "time": "21:15",
+      "label": "Go-out",
+      "rating": 1,
+      "events": [
+        "T",
+        "あの場に立ちたいと思ってしまう",
+        "いい人じゃないのか？",
+        "右に憧れちゃう"
+      ]
+    },
+    {
+      "time": "23:00",
+      "label": "Transit"
+    },
+    {
+      "time": "23:30",
+      "label": "Go-out",
+      "rating": 2,
+      "events": [
+        "トスアップしたい",
+        "いい場所",
+        "新しい戦い方に気づいた"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Life"
+    }
+  ],
+  "perma": {
+    "P": 4,
+    "E": 3,
+    "R": 2,
+    "M": 3,
+    "A": 3
+  }
+}
