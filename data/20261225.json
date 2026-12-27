@@ -1,0 +1,60 @@
+{
+  "date": "20261225",
+  "activity": [
+    {
+      "time": "5:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "6:45",
+      "label": "Life"
+    },
+    {
+      "time": "8:30",
+      "label": "Transit"
+    },
+    {
+      "time": "12:00",
+      "label": "Work"
+    },
+    {
+      "time": "13:15",
+      "label": "Life"
+    },
+    {
+      "time": "17:30",
+      "label": "Work"
+    },
+    {
+      "time": "18:30",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "Story drafting公開！"
+      ]
+    },
+    {
+      "time": "21:15",
+      "label": "Transit",
+      "rating": -1,
+      "events": [
+        "事故"
+      ]
+    },
+    {
+      "time": "23:00",
+      "label": "Life"
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 3,
+    "M": 3,
+    "A": 3
+  }
+}
