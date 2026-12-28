@@ -1,6 +1,6 @@
 // ブラウザの中で動く描画。make-image.mjs から呼ばれる。
 const { ymd, blocks, perma } = window.INPUT;
-const S = 2, INK = "#4a4642", FONT = "Yomogi";
+const S = window.INPUT.days ? 1.5 : 2, INK = "#4a4642", FONT = "Yomogi";
 
 // 同じ日なら、毎回同じ絵になる乱数
 let seed = Number(ymd) * 7 + 65;
@@ -115,7 +115,7 @@ const words = new Intl.Segmenter("ja", { granularity: "word" });
 function wrap(g, text, max) {
   const toks = [];
   for (const { segment: t } of words.segment(text)) {
-    if (toks.length && /^([ぁ-ん]|[、。，．！？!?・ー」』）)…]+)$/u.test(t)) toks[toks.length - 1] += t; else toks.push(t);
+    if (toks.length && /^([ぁ-ん]|[、。，．！？!?.,・ー」』）)…]+)$/u.test(t)) toks[toks.length - 1] += t; else toks.push(t);
   }
   const fit = (lim) => {
     const lines = []; let cur = "";
@@ -145,8 +145,9 @@ function place(bs, top, bottom, gap) {
 const V = { W: 1080, pph: 66, top: 150, r: 9, label: 27, text: 32, time: 122, x: 136, w: 380, bx: 566, bw: 470 };
 const STROKES = [{ angle: -0.85, gap: 6, width: 6.5, alpha: 0.5, len: 120 }, { angle: -0.7, gap: 11, width: 5, alpha: 0.4, len: 90 }];
 
-// ---- PERMA：五角形のグラフと合計。中心が0、外周が4 ----
+// ---- PERMA：五角形のグラフと合計。中心が0、外周が4。週は平均なので小数1桁 ----
 const PERMA = { R: 125, h: 415, sum: 52, sumInk: "#7d7872" };
+const score = (v) => (window.INPUT.days ? v.toFixed(1) : v);
 const polyPts = (vs) => vs.flatMap((a, i) => { // 角は3度打ちして、とがらせる
   const b = vs[(i + 1) % vs.length], n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[1] - a[1]) / 26));
   return [a, a, ...Array.from({ length: n }, (_, k) => [a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n])];
@@ -166,14 +167,22 @@ function drawPerma(fill, over, text, cx, y) {
   for (let r = 1; r <= 4; r++) outline(over, polyPts(perma.map((_, i) => pt(i, (R * r) / 4))), INK, r === 4 ? 2.2 : 1.3, r === 4 ? 0.7 : 0.45, 1);
   perma.forEach((a, i) => stroke(over, cx, cy, ...pt(i, R), INK, 1.3, 0.45));
   outline(over, polyPts(shape), INK, 3, 0.85);
-  perma.forEach((a, i) => { const [x, ly] = pt(i, R + 14), c = Math.cos(ang(i)); write(text, `${a.key} ${a.value}/4`, x, ly + (i === 0 ? 0 : i === 2 || i === 3 ? 24 : 6), 28, inkOf(a.color), { align: Math.abs(c) < 0.1 ? "center" : c > 0 ? "left" : "right", press: 1.2 }); });
+  perma.forEach((a, i) => { const [x, ly] = pt(i, R + 14), c = Math.cos(ang(i)); write(text, `${a.key} ${score(a.value)}/4`, x, ly + (i === 0 ? 0 : i === 2 || i === 3 ? 24 : 6), 28, inkOf(a.color), { align: Math.abs(c) < 0.1 ? "center" : c > 0 ? "left" : "right", press: 1.2 }); });
 
   // 合計と、答えの下線。右端に // を重ねる
-  const sum = `= ${perma.reduce((s, a) => s + a.value, 0)}`, by = cy + R * 0.81 + 104;
+  const sum = `= ${score(perma.reduce((s, a) => s + a.value, 0))}`, by = cy + R * 0.81 + 104;
   font(text, PERMA.sum); const w = text.measureText(sum).width, x0 = cx - w / 2 - 14, x1 = cx + w / 2 + 34, uy = by + 20;
   write(text, sum, cx, by, PERMA.sum, PERMA.sumInk, { align: "center", press: 1.4 });
   for (let i = 0; i < 2; i++) stroke(over, x0, uy, x1, uy, PERMA.sumInk, 2.8, 0.8);
   for (const dx of [-24, -11]) for (let i = 0; i < 2; i++) stroke(over, x1 + dx - 6, uy + 13, x1 + dx + 6, uy - 13, PERMA.sumInk, 2.8, 0.8);
+}
+
+function compose(W, H, fill, over, text) {
+  grain(fill, 1.0); grain(over, 0.8); grain(text, 0.45);
+  const out = layer(W, H); out.setTransform(1, 0, 0, 1, 0, 0);
+  out.fillStyle = "#fff"; out.fillRect(0, 0, W * S, H * S);
+  for (const g of [fill, over, text]) out.drawImage(g.canvas, 0, 0);
+  return out.canvas.toDataURL("image/png");
 }
 
 function draw() {
@@ -229,18 +238,14 @@ function draw() {
     });
   }
   if (perma) drawPerma(fill, over, text, V.bx + V.bw / 2, permaY);
-  grain(fill, 1.0); grain(over, 0.8); grain(text, 0.45);
-  const out = layer(W, H); out.setTransform(1, 0, 0, 1, 0, 0);
-  out.fillStyle = "#fff"; out.fillRect(0, 0, W * S, H * S);
-  for (const g of [fill, over, text]) out.drawImage(g.canvas, 0, 0);
-  return out.canvas.toDataURL("image/png");
+  return compose(W, H, fill, over, text);
 }
 
 (async () => {
   const pre = document.createElement("pre");
   try {
     if (!(await document.fonts.load(`32px ${FONT}`, "あA1")).length) throw new Error(`フォントが読めない: ${FONT}`);
-    pre.textContent = draw(); pre.id = "out";
+    pre.textContent = window.INPUT.days ? drawWeek() : draw(); pre.id = "out";
   } catch (e) { pre.id = "err"; pre.textContent = e.stack; }
   document.body.append(pre);
 })();
