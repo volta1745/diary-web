@@ -27,7 +27,7 @@ function drawWeek() {
     if (cols.every((c) => place(c.bubbles, top + 6, Y(1440) - 6, 8))) break;
   }
 
-  const right = X(days.length) - WK.gap, W = right + (perma ? WK.permaW : 60);
+  const right = X(days.length) - WK.gap, W = right + WK.permaW; // PERMAが無い週も、同じ大きさにそろえるため場所を空ける
   const H = Math.round(Y(1440) + 60);
   const fill = layer(W, H), over = layer(W, H), text = layer(W, H);
   const dot = (s) => `${s.slice(4, 6)}.${s.slice(6)}`, last = days[days.length - 1].ymd;
@@ -46,6 +46,7 @@ function drawWeek() {
   });
   cols.forEach((c, i) => {
     write(text, `${+c.ymd.slice(4, 6)}/${+c.ymd.slice(6)} (${DOW[i]})`, c.x + WK.w / 2, top - 22, 30, INK, { align: "center", press: 1 });
+    if (!c.blocks.length) write(text, "no data", c.x + WK.w / 2, Y(720) + 10, 30, "#7d7872", { align: "center", press: 1 });
     for (const p of c.blocks) {
       const y = Y(p.start) + 1.5, h = Y(p.end) - Y(p.start) - 3, pts = rectPts(c.x, y, WK.w, h, WK.r), path = wobble(pts, 1.1);
       for (const o of STROKES) hatch(fill, [c.x, y, WK.w, h], path, p.color, { ...o, angle: o.angle + jit(0.07) });

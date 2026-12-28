@@ -59,7 +59,7 @@ function weekInput() {
   const dates = Array.from({ length: 7 }, (_, i) => new Date(+mon + i * 864e5).toISOString().slice(0, 10).replaceAll("-", ""));
   const raw = dates.map((d) => {
     if (existsSync(fileOf(d))) return read(d);
-    console.warn(`データが無い日: ${d}（空欄にする）`);
+    console.warn(`データが無い日: ${d}（no data と書く）`);
     return { activity: [] };
   });
   const days = raw.map((day, i) => ({ ymd: dates[i], blocks: blocksOf(day) }));
