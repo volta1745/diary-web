@@ -1,0 +1,99 @@
+{
+  "date": "20261228",
+  "activity": [
+    {
+      "time": "1:00",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "8:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "8:30",
+      "label": "Life"
+    },
+    {
+      "time": "10:00",
+      "label": "Work"
+    },
+    {
+      "time": "10:45",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "12:00",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "12:45",
+      "label": "Life",
+      "events": [
+        "お好み焼き"
+      ]
+    },
+    {
+      "time": "14:00",
+      "label": "Work"
+    },
+    {
+      "time": "15:30",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "辛いけど−にするのは違う",
+        "他人のタスク予定に興味あるわけ無い"
+      ]
+    },
+    {
+      "time": "17:00",
+      "label": "Work"
+    },
+    {
+      "time": "18:00",
+      "label": "Work",
+      "rating": -1,
+      "events": [
+        "流石にもっと上手く説明できる気がする",
+        "もっと理解しといてくれよ"
+      ]
+    },
+    {
+      "time": "18:30",
+      "label": "Work"
+    },
+    {
+      "time": "19:00",
+      "label": "Hobby"
+    },
+    {
+      "time": "20:15",
+      "label": "Life",
+      "events": [
+        "焼肉"
+      ]
+    },
+    {
+      "time": "20:45",
+      "label": "Hobby",
+      "rating": -1,
+      "events": [
+        "ぐだ"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep"
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 2,
+    "R": 1,
+    "M": 2,
+    "A": 1
+  }
+}
