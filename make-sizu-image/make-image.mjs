@@ -1,8 +1,8 @@
 // 使い方: node make-image.mjs [--week] 20261227 [出力フォルダ]
 // ../data/YYYYMMDD.json を読み、sizu-YYYYMMDD.png を書く（省くとこのフォルダ）。Google Chrome が要る。
-// --week は、その日を含む月曜〜日曜を1枚にして sizu-week-月曜-日曜.png を書く。一言は日本語のものだけ載せる。
+// --week は、その日を含む月曜〜日曜を1枚にして weekly/sizu-week-月曜-日曜.png を書く。一言は日本語のものだけ載せる。
 // private.json（{"YYYYMMDD": {"元の一言の全文": "載せる文"}}）にある一言は、どちらの画像でも言い換える。空なら載せない。
-import { closeSync, existsSync, openSync, readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
+import { closeSync, existsSync, mkdirSync, openSync, readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -13,7 +13,7 @@ const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const here = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2), week = args[0] === "--week";
 if (week) args.shift();
-const [ymd, outDir = here] = args;
+const [ymd, outDir = week ? join(here, "weekly") : here] = args;
 if (!/^\d{8}$/.test(ymd ?? "")) throw new Error("日付を YYYYMMDD で渡してください");
 
 const PERMA_MIN_DAYS = 4; // 週の平均は、PERMAがこの日数以上ある週だけ描く
@@ -84,6 +84,7 @@ try {
   const dom = readFileSync(domFile, "utf8");
   const png = dom.match(/<pre id="out">data:image\/png;base64,([^<]+)<\/pre>/);
   if (!png) throw new Error(`描画に失敗: ${dom.match(/<pre id="err">([\s\S]*?)<\/pre>/)?.[1] ?? "出力なし"}`);
+  mkdirSync(outDir, { recursive: true });
   const out = join(outDir, `sizu-${name}.png`);
   writeFileSync(out, Buffer.from(png[1], "base64"));
   console.log(out);
