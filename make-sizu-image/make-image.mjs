@@ -1,6 +1,7 @@
 // 使い方: node make-image.mjs [--week] 20261227 [出力フォルダ]
 // ../data/YYYYMMDD.json を読み、sizu-YYYYMMDD.png を書く（省くとこのフォルダ）。Google Chrome が要る。
-// --week は、その日を含む月曜〜日曜を1枚にして sizu-week-月曜-日曜.png を書く。
+// --week は、その日を含む月曜〜日曜を1枚にして sizu-week-月曜-日曜.png を書く。一言は日本語のものだけ載せる。
+// private.json（{"YYYYMMDD": ["一言の全文"]}）にある一言は、どちらの画像にも載せない。
 import { closeSync, existsSync, openSync, readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -18,7 +19,21 @@ if (!/^\d{8}$/.test(ymd ?? "")) throw new Error("日付を YYYYMMDD で渡して
 const PERMA_MIN_DAYS = 4; // 週の平均は、PERMAがこの日数以上ある週だけ描く
 const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
 const fileOf = (d) => join(here, "../data", `${d}.json`);
-const read = (d) => JSON.parse(readFileSync(fileOf(d), "utf8"));
+const privateFile = join(here, "private.json");
+const hidden = existsSync(privateFile) ? JSON.parse(readFileSync(privateFile, "utf8")) : {};
+// 日記を読み、一言をそろえる。古い形式の note も、その区間の一言として扱うのは週だけ
+const read = (d) => {
+  const day = JSON.parse(readFileSync(fileOf(d), "utf8")), rest = new Set(hidden[d] ?? []);
+  day.activity = day.activity.map((a) => ({
+    ...a,
+    events: [...(a.events ?? []), ...(week && a.note ? [a.note] : [])].map((t) => t.trim()).filter((t) => {
+      if (hidden[d]?.includes(t)) { rest.delete(t); return false; }
+      return t && (!week || /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(t));
+    }),
+  }));
+  if (rest.size) throw new Error(`private.json の一言が日記に見つからない（${d}）: ${[...rest].join(" / ")}`);
+  return day;
+};
 const font = readFileSync(join(here, "fonts/Yomogi-Regular.ttf")).toString("base64");
 const { activity: colors, perma: permaColors } = JSON.parse(readFileSync(join(here, "colors.json"), "utf8"));
 const blocksOf = (day) => {
@@ -49,13 +64,7 @@ function weekInput() {
     console.warn(`データが無い日: ${d}（空欄にする）`);
     return { activity: [] };
   });
-  const days = raw.map((day, i) => ({
-    ymd: dates[i],
-    // 古い形式の note は、その区間の一言として events と同じに扱う
-    blocks: blocksOf({ activity: day.activity.map((a) => ({ ...a, events: [...(a.events ?? []), a.note].map((t) => t?.trim()).filter(Boolean) })) }),
-    // 古い形式の highlights は時刻を持たないので、帯の下に置く
-    highlights: (day.highlights ?? []).filter((h) => h.note?.trim()).sort((a, b) => b.value - a.value),
-  }));
+  const days = raw.map((day, i) => ({ ymd: dates[i], blocks: blocksOf(day) }));
   const rated = raw.map(axesOf).filter(Boolean);
   const perma = rated.length < PERMA_MIN_DAYS ? null : rated[0].map((a, i) => ({ ...a, value: rated.reduce((s, r) => s + r[i].value, 0) / rated.length }));
   if (!perma) console.warn(`PERMAは${rated.length}日分なので、グラフを省く`);
