@@ -1,7 +1,7 @@
 // 使い方: node make-image.mjs [--week] 20261227 [出力フォルダ]
 // ../data/YYYYMMDD.json を読み、sizu-YYYYMMDD.png を書く（省くとこのフォルダ）。Google Chrome が要る。
 // --week は、その日を含む月曜〜日曜を1枚にして sizu-week-月曜-日曜.png を書く。一言は日本語のものだけ載せる。
-// private.json（{"YYYYMMDD": ["一言の全文"]}）にある一言は、どちらの画像にも載せない。
+// private.json（{"YYYYMMDD": {"元の一言の全文": "載せる文"}}）にある一言は、どちらの画像でも言い換える。空なら載せない。
 import { closeSync, existsSync, openSync, readFileSync, writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -20,16 +20,14 @@ const PERMA_MIN_DAYS = 4; // 週の平均は、PERMAがこの日数以上ある�
 const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
 const fileOf = (d) => join(here, "../data", `${d}.json`);
 const privateFile = join(here, "private.json");
-const hidden = existsSync(privateFile) ? JSON.parse(readFileSync(privateFile, "utf8")) : {};
+const edits = existsSync(privateFile) ? JSON.parse(readFileSync(privateFile, "utf8")) : {};
 // 日記を読み、一言をそろえる。古い形式の note も、その区間の一言として扱うのは週だけ
 const read = (d) => {
-  const day = JSON.parse(readFileSync(fileOf(d), "utf8")), rest = new Set(hidden[d] ?? []);
+  const day = JSON.parse(readFileSync(fileOf(d), "utf8")), edit = edits[d] ?? {}, rest = new Set(Object.keys(edit));
   day.activity = day.activity.map((a) => ({
     ...a,
-    events: [...(a.events ?? []), ...(week && a.note ? [a.note] : [])].map((t) => t.trim()).filter((t) => {
-      if (hidden[d]?.includes(t)) { rest.delete(t); return false; }
-      return t && (!week || /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(t));
-    }),
+    events: [...(a.events ?? []), ...(week && a.note ? [a.note] : [])].map((t) => t.trim()).map((t) => { rest.delete(t); return edit[t] ?? t; })
+      .filter((t) => t && (!week || /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(t))),
   }));
   if (rest.size) throw new Error(`private.json の一言が日記に見つからない（${d}）: ${[...rest].join(" / ")}`);
   return day;
