@@ -1,0 +1,111 @@
+{
+  "date": "20261229",
+  "badDay": true,
+  "activity": [
+    {
+      "time": "5:00",
+      "label": "Sleep"
+    },
+    {
+      "time": "5:45",
+      "label": "None"
+    },
+    {
+      "time": "7:00",
+      "label": "Code",
+      "rating": 1,
+      "events": [
+        "過去分画像も作成"
+      ]
+    },
+    {
+      "time": "7:30",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "8:00",
+      "label": "Life"
+    },
+    {
+      "time": "8:45",
+      "label": "Hobby"
+    },
+    {
+      "time": "10:00",
+      "label": "Work"
+    },
+    {
+      "time": "11:00",
+      "label": "Work",
+      "rating": 1
+    },
+    {
+      "time": "11:45",
+      "label": "Work"
+    },
+    {
+      "time": "12:30",
+      "label": "Life"
+    },
+    {
+      "time": "13:00",
+      "label": "Work"
+    },
+    {
+      "time": "13:45",
+      "label": "Work",
+      "rating": 1,
+      "events": [
+        "義務会話",
+        "スマートでなくてごめんね"
+      ]
+    },
+    {
+      "time": "16:30",
+      "label": "Work"
+    },
+    {
+      "time": "17:30",
+      "label": "Work",
+      "rating": 2,
+      "events": [
+        "ラスト頑張り偉い"
+      ]
+    },
+    {
+      "time": "19:00",
+      "label": "Hobby",
+      "rating": -1
+    },
+    {
+      "time": "19:45",
+      "label": "Life",
+      "events": [
+        "すき焼き"
+      ]
+    },
+    {
+      "time": "20:45",
+      "label": "Go-out",
+      "events": [
+        "散歩"
+      ]
+    },
+    {
+      "time": "24:00",
+      "label": "Sleep",
+      "rating": -2,
+      "events": [
+        "風邪と吐き"
+      ]
+    }
+  ],
+  "perma": {
+    "P": 1,
+    "E": 1,
+    "R": 2,
+    "M": 2,
+    "A": 2
+  }
+}

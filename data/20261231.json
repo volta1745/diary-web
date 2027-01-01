@@ -1,0 +1,28 @@
+{
+  "date": "20261231",
+  "activity": [
+    {
+      "time": "13:00",
+      "label": "Sleep",
+      "rating": -1
+    },
+    {
+      "time": "14:30",
+      "label": "Life"
+    },
+    {
+      "time": "24:00",
+      "label": "Go-out",
+      "events": [
+        "明けまして"
+      ]
+    }
+  ],
+  "perma": {
+    "P": 2,
+    "E": 3,
+    "R": 3,
+    "M": 2,
+    "A": 2
+  }
+}
